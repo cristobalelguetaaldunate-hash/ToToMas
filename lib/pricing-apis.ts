@@ -44,7 +44,7 @@ class PricingAnalyzer {
 
   async getPriceHistory(productId: string): Promise<PriceData[]> {
     // Placeholder for historical price data
-    const history = []
+    const history: PriceData[] = []
     const now = new Date()
 
     for (let i = 30; i >= 0; i--) {
@@ -56,7 +56,7 @@ class PricingAnalyzer {
         average: Math.random() * 100 + 10,
         highest: Math.random() * 100 + 20,
         lowest: Math.random() * 100 + 5,
-        trend: Math.random() > 0.5 ? 'up' : 'down',
+        trend: Math.random() > 0.5 ? 'up' : 'down' as 'up' | 'down',
         currency: 'USD',
         lastUpdated: date.toISOString(),
       })
