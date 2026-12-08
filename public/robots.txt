@@ -1,0 +1,16 @@
+# TOTOMAS DS - robots.txt
+# Instrucciones para motores de búsqueda
+
+User-agent: *
+Allow: /
+Allow: /dashboard
+Disallow: /api/
+Disallow: /auth/
+Disallow: /.next/
+Disallow: /_next/
+
+# Crawl-delay (segundos)
+Crawl-delay: 1
+
+# Sitemap
+Sitemap: https://totomas-ds.vercel.app/sitemap.xml
